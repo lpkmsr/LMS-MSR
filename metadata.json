@@ -1,0 +1,11 @@
+{
+  "name": "LPK MSR INDONESIA",
+  "description": "Aplikasi Sistem Manajemen Pembelajaran (LMS) LPK MSR INDONESIA dengan fitur Absensi GPS & Swafoto, Modul Digital SKKNI, CBT Engine, dan Sistem Sertifikasi Kompetensi Otomatis BNSP.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
